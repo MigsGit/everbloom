@@ -73,11 +73,14 @@ This feedback was sent from your website's feedback form.
 
 ```
 everbloom/
-├── feedback.html          # Main feedback page
-├── feedback-styles.css    # Styling and animations
-├── feedback.js           # Interactive functionality
-├── assets/               # Images and logos
-└── README.md    # This file
+├── assets/
+├── feedback.html
+├── feedback-styles.css
+├── feedback.js
+├── index.html
+└── README.md
+├── script.js
+├── styles.css
 ```
 
 ## Customization
