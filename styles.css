@@ -1459,7 +1459,7 @@ a:hover {
     font-family: 'Playfair Display', serif;
     font-size: clamp(2.5rem, 5vw, 5rem);
     font-weight: 700;
-    color: var(--primary);
+    color: var(--color-soft-mint-strong);
     margin-bottom: 2rem;
 }
 
@@ -1611,7 +1611,7 @@ a:hover {
     font-family: 'Playfair Display', serif;
     font-size: clamp(1.875rem, 3vw, 4rem);
     font-weight: 700;
-    color: var(--primary);
+    color: var(--color-soft-mint-strong);
     margin-bottom: 1.5rem;
 }
 
@@ -1644,7 +1644,7 @@ a:hover {
 
 .feature-item h4 {
     font-weight: 600;
-    color: var(--primary);
+    color: var(--color-soft-mint-strong);
     margin-bottom: 0.25rem;
 }
 
@@ -1664,7 +1664,7 @@ a:hover {
     font-family: 'Playfair Display', serif;
     font-size: 1.25rem;
     font-weight: 600;
-    color: var(--primary);
+    color: var(--color-soft-mint-strong);
     margin-bottom: 1rem;
 }
 
@@ -1677,7 +1677,7 @@ a:hover {
 
 .spec-label {
     font-weight: 500;
-    color: var(--primary);
+    color: var(--color-soft-mint-strong);
 }
 
 .spec-value {
@@ -1826,7 +1826,7 @@ a:hover {
     font-family: 'Playfair Display', serif;
     font-size: 1.5rem;
     font-weight: 600;
-    color: var(--primary);
+    color: var(--color-soft-mint-strong);
     margin-bottom: 1rem;
 }
 
@@ -1861,7 +1861,7 @@ a:hover {
 
 .contact-method h4 {
     font-weight: 600;
-    color: var(--primary);
+    color: var(--color-soft-mint-strong);
     margin-bottom: 0.25rem;
 }
 
@@ -1871,7 +1871,7 @@ a:hover {
 
 .social-links h4 {
     font-weight: 600;
-    color: var(--primary);
+    color: var(--color-soft-mint-strong);
     margin-bottom: 1rem;
 }
 
@@ -1979,7 +1979,7 @@ a:hover {
 
 .footer-links h4 {
     font-weight: 600;
-    color: var(--primary-foreground);
+    color: var(--color-soft-mint-strong);
     margin-bottom: 1rem;
 }
 
