@@ -1,23 +1,38 @@
 /* CSS Variables */
 :root {
-    --primary: hsl(30 25% 85%);
-    --primary-hover: #059669;
-    --secondary: #6b7280;
-    --accent: #f59e0b;
-    --accent-hover: #d97706;
-    --background: #ffffff;
-    --surface: #f9fafb;
-    --border: #e5e7eb;
-    --text: #111827;
-    --text-secondary: #6b7280;
-    --success: #10b981;
-    --error: #ef4444;
-    --warning: #f59e0b;
+    --color-dark-forest: rgb(81, 94, 68);
+    --color-deep-sage: rgb(89, 103, 77);
+    --color-olive: rgb(105, 120, 91);
+    --color-light-sage: rgb(128, 143, 112);
+    --color-soft-mint: rgb(179, 195, 166);
+    --color-soft-mint-strong: rgb(220, 232, 210);
+    --color-soft-mint-contrast: rgb(230, 240, 220);
+
+    --color-bg: var(--color-deep-sage);
+    --color-surface: var(--color-olive);
+    --color-border: var(--color-light-sage);
+    --color-text-primary: var(--color-soft-mint-contrast);
+    --color-text-muted: var(--color-soft-mint-strong);
+    --color-focus-ring: rgba(230, 240, 220, 0.55);
+
+    --primary: var(--color-dark-forest);
+    --primary-hover: var(--color-deep-sage);
+    --secondary: var(--color-olive);
+    --accent: var(--color-soft-mint-contrast);
+    --accent-hover: var(--color-soft-mint-strong);
+    --background: var(--color-bg);
+    --surface: var(--color-surface);
+    --border: var(--color-border);
+    --text: var(--color-text-primary);
+    --text-secondary: var(--color-text-muted);
+    --success: var(--color-soft-mint);
+    --error: rgb(154, 92, 78);
+    --warning: rgb(214, 182, 119);
     --radius: 12px;
     --radius-sm: 8px;
-    --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
-    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --shadow: 0 12px 30px -14px rgba(31, 42, 22, 0.28);
+    --shadow-lg: 0 18px 40px -18px rgba(31, 42, 22, 0.36);
+    --shadow-xl: 0 26px 60px -22px rgba(31, 42, 22, 0.44);
     --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -30,10 +45,21 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-    line-height: 1.6;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
     color: var(--text);
-    background: var(--background);
+    background:
+        radial-gradient(circle at top right, rgba(230, 240, 220, 0.08), transparent 28%),
+        linear-gradient(180deg, var(--color-bg), var(--color-dark-forest));
+}
+
+html {
+    color-scheme: dark;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 3px;
 }
 
 /* Feedback Section */

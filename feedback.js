@@ -2,9 +2,9 @@
 lucide.createIcons();
 
 const emailSettings = {
-    serviceId: 'service_hdzypdf',
-    templateId: 'template_0mmoz5o', 
-    publicKey: 'xfooa-RHz07D3dGoh'
+    serviceId: 'service_e5mqpbu',
+    templateId: 'template_r0i15he', 
+    publicKey: 'DfD3G7yL-gBoZRsFV'
 };
 
 // Initialize EmailJS
