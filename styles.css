@@ -7,8 +7,8 @@
 
 /* CSS Custom Properties (Design System) */
 :root {
-    /* --color-dark-forest: rgb(81, 94, 68); */
-    --color-dark-forest: rgb(248, 248, 247);
+    --color-dark-forest: rgb(81, 94, 68);
+    /* --color-dark-forest: rgb(248, 248, 247); */
     --color-deep-sage: rgb(89, 103, 77);
     --color-olive: rgb(105, 120, 91);
     --color-light-sage: rgb(128, 143, 112);
@@ -878,8 +878,17 @@ a:hover {
     transform: rotate(5deg);
 }
 
-.logo-text {
+
+/* .logo-text {
     background: var(--gradient-primary);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    transition: var(--transition-smooth);
+} */
+.logo-text {
+    background: var(--color-soft-mint-strong);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
